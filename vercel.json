@@ -1,0 +1,8 @@
+{
+    "rewrites": [
+        {
+        "source": "/api_countries/:path*",
+        "destination": "https://api.restcountries.com/:path*"
+        }
+    ]
+}
